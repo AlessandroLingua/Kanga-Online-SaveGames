@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+data/manifest.yaml
+*.log
+.tmp/
+*.local
+client_secret*.json
+google-client*.json
+credentials.json
+tokens.json
+Kanga-Online-Savegames-client*.json
